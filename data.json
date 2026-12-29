@@ -1,0 +1,196 @@
+{
+ "shop": "糖水铺子（步行街店）",
+ "currency": "CNY",
+ "categories": [
+  "炖品",
+  "糖水",
+  "冰品",
+  "糕点",
+  "加料"
+ ],
+ "slot_label": "取餐时段",
+ "slots": [
+  "13:00-13:30",
+  "13:30-14:00",
+  "14:00-14:30",
+  "14:30-15:00",
+  "15:00-15:30",
+  "19:00-19:30",
+  "19:30-20:00",
+  "20:00-20:30"
+ ],
+ "dishes": [
+  {
+   "code": "TS-101",
+   "name": "银耳莲子羹",
+   "category": "炖品",
+   "price_fen": 1200,
+   "sold_out": false
+  },
+  {
+   "code": "TS-102",
+   "name": "雪梨川贝",
+   "category": "炖品",
+   "price_fen": 1500,
+   "sold_out": false
+  },
+  {
+   "code": "TS-103",
+   "name": "红豆沙",
+   "category": "炖品",
+   "price_fen": 1000,
+   "sold_out": false
+  },
+  {
+   "code": "TS-104",
+   "name": "桃胶皂角米",
+   "category": "炖品",
+   "price_fen": 1800,
+   "sold_out": false
+  },
+  {
+   "code": "TS-105",
+   "name": "双皮奶",
+   "category": "炖品",
+   "price_fen": 1200,
+   "sold_out": false
+  },
+  {
+   "code": "TS-106",
+   "name": "姜撞奶",
+   "category": "糖水",
+   "price_fen": 1400,
+   "sold_out": false
+  },
+  {
+   "code": "TS-107",
+   "name": "番薯糖水",
+   "category": "糖水",
+   "price_fen": 1000,
+   "sold_out": false
+  },
+  {
+   "code": "TS-108",
+   "name": "芝麻糊",
+   "category": "糖水",
+   "price_fen": 1000,
+   "sold_out": true
+  },
+  {
+   "code": "TS-109",
+   "name": "薏米腐竹",
+   "category": "糖水",
+   "price_fen": 1200,
+   "sold_out": false
+  },
+  {
+   "code": "TS-110",
+   "name": "木瓜炖奶",
+   "category": "糖水",
+   "price_fen": 1600,
+   "sold_out": false
+  },
+  {
+   "code": "TS-111",
+   "name": "杨枝甘露",
+   "category": "冰品",
+   "price_fen": 1800,
+   "sold_out": false
+  },
+  {
+   "code": "TS-112",
+   "name": "芒果冰沙",
+   "category": "冰品",
+   "price_fen": 1600,
+   "sold_out": false
+  },
+  {
+   "code": "TS-113",
+   "name": "红豆刨冰",
+   "category": "冰品",
+   "price_fen": 1400,
+   "sold_out": false
+  },
+  {
+   "code": "TS-114",
+   "name": "椰汁西米露",
+   "category": "冰品",
+   "price_fen": 1200,
+   "sold_out": true
+  },
+  {
+   "code": "TS-115",
+   "name": "龟苓膏",
+   "category": "冰品",
+   "price_fen": 1300,
+   "sold_out": false
+  },
+  {
+   "code": "TS-116",
+   "name": "桂花糕",
+   "category": "糕点",
+   "price_fen": 800,
+   "sold_out": false
+  },
+  {
+   "code": "TS-117",
+   "name": "椰汁糕",
+   "category": "糕点",
+   "price_fen": 900,
+   "sold_out": false
+  },
+  {
+   "code": "TS-118",
+   "name": "蛋挞",
+   "category": "糕点",
+   "price_fen": 700,
+   "sold_out": false
+  },
+  {
+   "code": "TS-119",
+   "name": "绿豆糕",
+   "category": "糕点",
+   "price_fen": 800,
+   "sold_out": false
+  },
+  {
+   "code": "TS-120",
+   "name": "芋头酥",
+   "category": "糕点",
+   "price_fen": 600,
+   "sold_out": false
+  },
+  {
+   "code": "TS-121",
+   "name": "手工芋圆",
+   "category": "加料",
+   "price_fen": 400,
+   "sold_out": false
+  },
+  {
+   "code": "TS-122",
+   "name": "珍珠",
+   "category": "加料",
+   "price_fen": 300,
+   "sold_out": false
+  },
+  {
+   "code": "TS-123",
+   "name": "仙草",
+   "category": "加料",
+   "price_fen": 400,
+   "sold_out": false
+  },
+  {
+   "code": "TS-124",
+   "name": "红豆",
+   "category": "加料",
+   "price_fen": 400,
+   "sold_out": true
+  }
+ ],
+ "full_reduction": {
+  "threshold_fen": 5000,
+  "cut_fen": 800
+ }
+}
